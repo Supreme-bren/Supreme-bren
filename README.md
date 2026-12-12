@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently working on **Amazon Price Tracker**
 
-- 🌱 I’m currently learning **React, Django, Flask, Node JS, Express JS**
+- 🌱 I’m currently learning **React, Flask, Node JS, Express JS**
 
 - 👨‍💻 All of my projects are available at [https://github.com/Supreme-bren?tab=repositories](https://github.com/Supreme-bren?tab=repositories)
 
