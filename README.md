@@ -5,7 +5,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=supreme-bren&label=Profile%20views&color=0e75b6&style=flat" alt="supreme-bren" /> </p>
 
-- 🔭 I’m currently working on **Online Shop**
+- 🔭 I’m currently working on **Amazon Price Tracker**
 
 - 🌱 I’m currently learning **React, Django, Flask, Node JS, Express JS**
 
